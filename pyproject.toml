@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shamir"
+version = "0.1.0"
+description = "Shamir secret sharing over GF(256) with threshold splitting and reconstruction"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Naim" }]
+keywords = ["shamir", "secret-sharing", "cryptography", "gf256", "threshold", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Security :: Cryptography",
+]
+
+[project.scripts]
+shamir = "shamir.cli:main"
+
+[tool.setuptools]
+packages = ["shamir"]
